@@ -1,0 +1,8 @@
+# <name> <input in mayhem/test/data> [pdbripper_cli options] ; expected output: mayhem/test/expected/<name>
+point_cpp point.sym -p
+point_xntsv point.sym -x
+point_sortname point.sym -n -c
+point_sortdeps point.sym -d -f
+flags_cpp flags.sym
+flags_fixstructs flags.sym -s
+flags_fixall_align flags.sym -a -l

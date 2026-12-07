@@ -1,0 +1,45 @@
+{
+    "name": "point_xntsv",
+    "structs": [
+        {
+            "infofile": "struct POINT.txt",
+            "name": "struct POINT",
+            "positions": [
+                {
+                    "name": "x",
+                    "offset": 0,
+                    "size": 4,
+                    "type": "int"
+                },
+                {
+                    "name": "y",
+                    "offset": 4,
+                    "size": 4,
+                    "type": "int"
+                }
+            ],
+            "size": 8
+        },
+        {
+        },
+        {
+            "infofile": "class SHAPE.txt",
+            "name": "class SHAPE",
+            "positions": [
+                {
+                    "name": "origin",
+                    "offset": 0,
+                    "size": 8,
+                    "type": "struct POINT"
+                },
+                {
+                    "name": "count",
+                    "offset": 8,
+                    "size": 4,
+                    "type": "unsigned long"
+                }
+            ],
+            "size": 16
+        }
+    ]
+}

@@ -1,0 +1,5 @@
+# build context for mayhem/Dockerfile: the full repo incl. .git, minus local build outputs
+mayhem/build/
+mayhem/out/
+*.o
+*.a
